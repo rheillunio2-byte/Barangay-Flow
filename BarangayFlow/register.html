@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Barangay-Flow</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-body">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="auth-shell">
+    <aside class="auth-visual">
+      <a class="brand" href="login.html" aria-label="Barangay-Flow home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span><b>barangay<span>flow</span></b><small>COMMUNITY SERVICES</small></span>
+      </a>
+      <div>
+        <h1>Welcome to <span>Barangay-Flow</span></h1>
+        <p class="auth-tagline">Your community. Better connected. Better served.</p>
+        <ul class="auth-points">
+          <li>Request barangay certificates online</li>
+          <li>Track the status of your requests</li>
+          <li>Report community concerns privately</li>
+          <li>Book an appointment at the barangay hall</li>
+        </ul>
+      </div>
+    </aside>
+    <main class="auth-panel" id="main">
+      <div class="auth-card">
+        <h2>Create your account</h2>
+        <p class="lead">For residents of the barangay. The barangay office will verify your account before you can use services.</p>
+        <div id="alert" class="auth-alert" hidden></div>
+        <form id="registerForm" class="auth-form" novalidate>
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" required maxlength="120" aria-describedby="fullName-error">
+          <span class="field-error" id="fullName-error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-error">
+          <span class="field-error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="pw-wrap">
+            <input id="password" name="password" type="password" autocomplete="new-password" required aria-describedby="password-error password-hint">
+            <button type="button" class="pw-toggle" data-toggle-password="password" aria-pressed="false" aria-label="Show password">Show</button>
+          </div>
+          <span class="hint" id="password-hint">At least 8 characters, with letters and numbers.</span>
+          <span class="field-error" id="password-error"></span>
+        </div>
+        <div class="field">
+          <label for="confirm">Confirm password</label>
+          <div class="pw-wrap">
+            <input id="confirm" name="confirm" type="password" autocomplete="new-password" required aria-describedby="confirm-error">
+            <button type="button" class="pw-toggle" data-toggle-password="confirm" aria-pressed="false" aria-label="Show password">Show</button>
+          </div>
+          <span class="field-error" id="confirm-error"></span>
+        </div>
+        <details class="privacy-details">
+          <summary>How your information is used</summary>
+          <p>We collect your name and email to create your account. The barangay office uses them to verify you and to process your requests, concerns and appointments. Only authorized barangay staff can see your records. Please contact the barangay office if you have questions or want your information corrected.</p>
+        </details>
+        <label class="check-inline"><input type="checkbox" id="agree" required> I have read how my information is used.</label>
+        <span class="field-error" id="agree-error"></span>
+        <button class="btn btn-dark" type="submit" id="submitBtn">Create account</button>
+        </form>
+        <div id="doneBox" hidden></div>
+        <p class="auth-footer">Already registered? <a class="auth-link" href="login.html">Sign in</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script type="module" src="js/pages/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "barangay-flow-tests",
+  "private": true,
+  "description": "Optional developer tests for Barangay-Flow. Not needed to run or deploy the app, and kept in this folder so hosting never installs them.",
+  "scripts": {
+    "test:unit": "node --test validators.test.mjs logic.test.mjs",
+    "test:static": "node static-checks.mjs",
+    "test:auth": "node auth-ui.cjs",
+    "test:resident": "node resident-ui.cjs",
+    "test:staff": "node staff-ui.cjs",
+    "test:payments": "node payments-ui.cjs",
+    "test:reports": "node reports-ui.cjs",
+    "test:journey": "node journey-ui.cjs",
+    "screenshots": "node make-screenshots.cjs",
+    "test": "npm run test:unit && npm run test:static && npm run test:auth && npm run test:resident && npm run test:staff && npm run test:payments && npm run test:reports && npm run test:demo && npm run test:journey",
+    "test:demo": "node demo-ui.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

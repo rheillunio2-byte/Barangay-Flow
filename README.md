@@ -1,4 +1,4 @@
-![Animated Barangay-Flow header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:064E3B,100:10B981&height=220&section=header&text=Barangay-Flow&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=A%20Smarter%20Way%20to%20Serve%20the%20Community&descAlignY=60&descSize=16&animation=fadeIn)
+![Barangay-Flow animated emerald wave header](https://capsule-render.vercel.app/api?type=waving&color=0:071A16,35:064E3B,70:0D9488,100:34D399&height=250&section=header&text=Barangay-Flow&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=A%20Smarter%20Way%20to%20Serve%20the%20Community&descAlignY=61&descSize=17&animation=twinkling)
 
 # Barangay-Flow
 
@@ -222,3 +222,7 @@ MIT. See [LICENSE](LICENSE).
 ## Contributors
 
 Created by **Rheil Evans Lunio**. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
+
+## AI Assistance
+
+Documentation improvements and animated header design developed with assistance from ChatGPT (OpenAI).

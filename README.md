@@ -222,3 +222,7 @@ MIT. See [LICENSE](LICENSE).
 ## Contributors
 
 Created by **Rheil Evans Lunio**. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
+
+## AI Assistance
+
+Documentation improvements and animated header design developed with assistance from ChatGPT (OpenAI).

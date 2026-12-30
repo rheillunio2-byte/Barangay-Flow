@@ -1,3 +1,5 @@
+![Animated Barangay-Flow header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:064E3B,100:10B981&height=220&section=header&text=Barangay-Flow&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=A%20Smarter%20Way%20to%20Serve%20the%20Community&descAlignY=60&descSize=16&animation=fadeIn)
+
 # Contributing to Barangay-Flow
 
 Thank you for helping. Barangay-Flow is meant to stay small, readable and safe to run for a real barangay, so contributions are judged on those three things.

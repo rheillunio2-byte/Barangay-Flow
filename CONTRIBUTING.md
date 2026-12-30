@@ -15,8 +15,8 @@ Thank you for helping. Barangay-Flow is meant to stay small, readable and safe t
 ## Getting started
 
 ```bash
-git clone <repository>
-cd BarangayFlow
+git clone https://github.com/rheillunio2-byte/Barangay-Flow.git
+cd Barangay-Flow/BarangayFlow     # the website folder inside the repository
 python3 -m http.server 8080        # Windows: python -m http.server 8080
 # open http://localhost:8080/login.html and click "Try the demo", no database needed
 ```
@@ -24,6 +24,8 @@ python3 -m http.server 8080        # Windows: python -m http.server 8080
 Full Supabase setup is in [docs/SETUP.md](docs/SETUP.md). Architecture and the screen-by-screen design are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Before you open a pull request
+
+Run these from the repository root (the folder that contains `tests/`), not from the `BarangayFlow` website folder. If you fork the project, clone your fork in the step above.
 
 ```bash
 node --test tests/validators.test.mjs tests/logic.test.mjs
